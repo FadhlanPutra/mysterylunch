@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mysterylunch",
+  "version": "${version}",
+  "name": "Mystery Lunch",
+  "icon": "assets/mysterylunch/icon.png",
+  "description": "A mysterious lunch box every day. What is inside? Luck of the draw. Entirely fictional.",
+  "authors": ["lann"],
+  "contact": {
+    "homepage": "https://github.com/fadhlanputra/mysterylunch",
+    "sources": "https://github.com/fadhlanputra/mysterylunch",
+    "issues": "https://github.com/fadhlanputra/mysterylunch/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.lann.mysterylunch.MysteryLunch"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

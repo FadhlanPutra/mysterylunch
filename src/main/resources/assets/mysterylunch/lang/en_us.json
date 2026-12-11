@@ -1,0 +1,15 @@
+{
+  "item.mysterylunch.lunch": "Mystery Lunch Box",
+  "message.mysterylunch.deadly_poison": "Your stomach twists badly... milk will not help.",
+  "message.mysterylunch.poison": "Food poisoning. Find milk!",
+  "message.mysterylunch.no_hunger": "You ate it, but feel no fuller.",
+  "message.mysterylunch.rotten": "Tastes a bit off...",
+  "message.mysterylunch.normal": "A decent, ordinary lunch.",
+  "message.mysterylunch.full": "Completely full!",
+  "message.mysterylunch.all_buffs": "Impossible. The perfect lunch!",
+  "commands.mysterylunch.reload": "Mystery Lunch config reloaded. Check the log for warnings.",
+  "death.attack.mysterylunch.lunch": "%1$s did not survive lunch",
+  "death.attack.mysterylunch.lunch.player": "%1$s did not survive lunch while fighting %2$s",
+  "broadcast.mysterylunch.deadly_poison": "%s got severe food poisoning from lunch!",
+  "broadcast.mysterylunch.all_buffs": "%s got the perfect lunch!"
+}

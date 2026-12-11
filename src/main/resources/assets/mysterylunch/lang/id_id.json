@@ -1,0 +1,15 @@
+{
+  "item.mysterylunch.lunch": "Kotak Makan Misterius",
+  "message.mysterylunch.deadly_poison": "Perutmu melilit parah... susu tidak akan menolong.",
+  "message.mysterylunch.poison": "Keracunan. Cari susu!",
+  "message.mysterylunch.no_hunger": "Dimakan, tapi tidak kenyang sama sekali.",
+  "message.mysterylunch.rotten": "Rasanya agak basi...",
+  "message.mysterylunch.normal": "Lumayan, makan siang biasa.",
+  "message.mysterylunch.full": "Kenyang total!",
+  "message.mysterylunch.all_buffs": "Mustahil. Ini makan siang sempurna!",
+  "commands.mysterylunch.reload": "Config Mystery Lunch dimuat ulang. Cek log kalau ada peringatan.",
+  "death.attack.mysterylunch.lunch": "%1$s tidak selamat dari makan siangnya",
+  "death.attack.mysterylunch.lunch.player": "%1$s tidak selamat dari makan siangnya saat melawan %2$s",
+  "broadcast.mysterylunch.deadly_poison": "%s keracunan parah gara-gara makan siangnya!",
+  "broadcast.mysterylunch.all_buffs": "%s dapat makan siang sempurna!"
+}

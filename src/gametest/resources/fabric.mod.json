@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mysterylunch-test",
+  "version": "1.0.0",
+  "name": "Mystery Lunch Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["com.lann.mysterylunch.MysteryLunchTest"]
+  }
+}
