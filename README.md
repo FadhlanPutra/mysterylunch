@@ -27,7 +27,7 @@ Deadly poison and the jackpot are announced in chat. Creative players are immune
 
 ## Requirements
 
-- Minecraft 26.3
+- Minecraft 26.4
 - Fabric Loader 0.20.1+
 - Fabric API
 
